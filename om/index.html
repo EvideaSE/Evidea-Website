@@ -1,0 +1,216 @@
+<!doctype html>
+<!--
+  Evidea: about page.
+  Hand-written, no build step, no third-party requests. Colours, type and components
+  come from assets/brand.css, the layout from assets/site.css.
+  Swedish is the default and lives in the markup. English for this page is in the
+  EVIDEA_EN object at the bottom, and for the shared header and footer in assets/site.js.
+  When you change a Swedish text, change its English twin too.
+-->
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FBF7EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E141A" media="(prefers-color-scheme: dark)">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Om Evidea | Från påstående till källa</title>
+<meta name="description" content="Evidea är en öppen plattform under uppbyggnad för neutral och källgranskad kunskap om graviditet och förlossning. Vad vi gör, hur vi arbetar och vilka vi är.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Evidea">
+<meta property="og:url" content="https://evidea.se/om/">
+<meta property="og:title" content="Om Evidea | Från påstående till källa">
+<meta property="og:description" content="Evidea är en öppen plattform under uppbyggnad för neutral och källgranskad kunskap om graviditet och förlossning. Vad vi gör, hur vi arbetar och vilka vi är.">
+<meta property="og:locale" content="sv_SE">
+<link rel="canonical" href="https://evidea.se/om/">
+<link rel="alternate" hreflang="sv" href="https://evidea.se/om/">
+<link rel="alternate" hreflang="en" href="https://evidea.se/om/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://evidea.se/om/">
+<link rel="icon" type="image/png" href="../assets/logo-mark.png">
+<link rel="preload" href="../assets/fonts/literata.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/brand.css">
+<link rel="stylesheet" href="../assets/site.css">
+<noscript><style>.lang { display: none; }</style></noscript>
+</head>
+<body>
+<a class="button skip" href="#main" data-i18n="skip">Hoppa till innehållet</a>
+
+<header class="site-header">
+    <a class="logo" href="../" data-i18n-aria="home" aria-label="Evidea, till startsidan"><img src="../assets/logo-mark.png" alt="" width="220" height="168"><span>Evidea</span></a>
+    <nav data-i18n-aria="nav_label" aria-label="Huvudmeny">
+        <ul>
+            <li><a href="../" data-i18n="nav_start">Start</a></li>
+            <li><a href="../om/" aria-current="page" data-i18n="nav_about">Om Evidea</a></li>
+            <li><a href="../artiklar/hemma-eller-pa-sjukhus/" data-i18n="nav_article">Artikel</a></li>
+            <li><a href="../varumarke/" data-i18n="nav_brand">Varumärke</a></li>
+        </ul>
+    </nav>
+    <div class="lang" role="group" data-i18n-aria="language_label" aria-label="Välj språk">
+        <button type="button" data-lang="sv" lang="sv" aria-pressed="true" aria-label="Svenska">SV</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false" aria-label="English">EN</button>
+    </div>
+</header>
+
+<main id="main">
+
+    <div class="hero">
+        <span class="sun" aria-hidden="true"></span>
+        <svg class="waves" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+            <path class="w1" d="M0 70C240 10 480 130 720 80S1200 20 1440 90V220H0Z"/>
+            <path class="w2" d="M0 115C300 55 520 175 800 115S1250 75 1440 135V220H0Z"/>
+            <path class="w3" d="M0 155C220 105 500 200 780 150S1260 125 1440 165V220H0Z"/>
+            <path class="w4" d="M0 190C260 150 560 222 860 185S1300 165 1440 195V220H0Z"/>
+        </svg>
+        <div class="hero__inner">
+            <div class="hero__card">
+                <p class="eyebrow caps" data-i18n="eyebrow">Om Evidea</p>
+                <h1 data-i18n="h1">Från påstående till källa</h1>
+                <p class="lead" data-i18n-html="lead"><strong>Evidea</strong> är en öppen plattform under uppbyggnad. Vi samlar forskningen om graviditet och förlossning, visar var den kommer ifrån och gör den begriplig. Vi börjar med valet av födelseplats.</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="prose" aria-labelledby="h-why">
+        <p class="eyebrow caps" data-i18n="why_eyebrow">Bakgrund</p>
+        <h2 id="h-why" data-i18n="why_h">Varför Evidea behövs</h2>
+        <p data-i18n="why_p1">Den som söker svar inför en förlossning möter forum, rubriker, åsikter och enstaka studier som säger emot varandra. Det är svårt att se vad som bygger på forskning, vad som är tyckande och vad ingen ännu har undersökt.</p>
+        <p data-i18n="why_p2">Forskningen finns, men den är utspridd, ofta skriven för andra forskare och ibland låst bakom betalväggar. Evidea vill göra det möjligt att följa ett påstående tillbaka till källan bakom det, och se vad den källan faktiskt säger.</p>
+        <blockquote class="pullquote"><span data-i18n="quote_1">Vi visar underlaget.</span><span data-i18n="quote_2">Slutsatsen är din.</span></blockquote>
+    </section>
+
+    <section aria-labelledby="h-promise">
+        <p class="eyebrow caps" data-i18n="promise_eyebrow">Löften</p>
+        <h2 id="h-promise" data-i18n="promise_h">Tre saker du ska kunna lita på</h2>
+        <ul class="cards">
+            <li class="tile"><span class="node study large" aria-hidden="true"></span><h3 data-i18n="pr1_t">Källgranskat</h3><p data-i18n="pr1_b">Varje påstående leder till sin källa. Du ska kunna se vem som har undersökt vad, hur och när.</p></li>
+            <li class="tile"><span class="node topic large" aria-hidden="true"></span><h3 data-i18n="pr2_t">Neutralt</h3><p data-i18n="pr2_b">Evidea är inget inlägg i en medicinsk debatt. Vi redovisar vad forskningen visar, också när resultaten pekar åt olika håll.</p></li>
+            <li class="tile"><span class="node large" style="background: var(--color-sage)" aria-hidden="true"></span><h3 data-i18n="pr3_t">Öppet</h3><p data-i18n="pr3_b">Kunskapen ska vara fritt tillgänglig för alla, utan inloggning och utan betalvägg.</p></li>
+        </ul>
+    </section>
+
+    <section class="prose" aria-labelledby="h-how">
+        <p class="eyebrow caps" data-i18n="how_eyebrow">Metod</p>
+        <h2 id="h-how" data-i18n="how_h">Så arbetar vi</h2>
+        <ol class="steps">
+            <li><div><strong data-i18n="st1_t">Samla</strong><span data-i18n="st1_b">Vi samlar studier, riktlinjer och erfarenheter som rör en fråga.</span></div></li>
+            <li><div><strong data-i18n="st2_t">Beskriva</strong><span data-i18n="st2_b">Vi beskriver varje källa: vilken sorts studie det är, vilka som ingick, var den gjordes och om den är referentgranskad.</span></div></li>
+            <li><div><strong data-i18n="st3_t">Koppla</strong><span data-i18n="st3_b">Vi kopplar ihop källorna till en karta, så att det syns hur kunskapen hänger ihop.</span></div></li>
+            <li><div><strong data-i18n="st4_t">Visa luckorna</strong><span data-i18n="st4_b">Vi säger också var forskningen saknar svar. Att ingen vet ännu är också kunskap.</span></div></li>
+        </ol>
+        <p><a class="button secondary" href="../artiklar/hemma-eller-pa-sjukhus/" data-i18n="how_link">Se hur det ser ut i en artikel</a></p>
+    </section>
+
+    <section class="prose" aria-labelledby="h-not">
+        <p class="eyebrow caps" data-i18n="not_eyebrow">Gränser</p>
+        <h2 id="h-not" data-i18n="not_h">Vad Evidea inte är</h2>
+        <p data-i18n="not_p1">Evidea är ingen vårdgivare och ger inga medicinska råd. Vi väljer inte åt dig, och vi förespråkar ingen födelseplats framför någon annan.</p>
+        <p data-i18n="not_p2">Beslut om din egen vård fattar du tillsammans med din barnmorska eller läkare. Evidea vill att du ska kunna gå in i det samtalet med underlaget framför dig.</p>
+    </section>
+
+    <section class="prose" aria-labelledby="h-now">
+        <p class="eyebrow caps" data-i18n="now_eyebrow">Läget</p>
+        <h2 id="h-now" data-i18n="now_h">Var vi står nu</h2>
+        <p data-i18n="now_p1">Evidea är under utveckling. Det som finns i dag är en första inblick: startsidan, den här sidan och en första artikel som visar hur vi vill presentera en källa. Kunskapskartan byggs steg för steg.</p>
+    </section>
+
+    <section aria-labelledby="h-who">
+        <p class="eyebrow caps" data-i18n="who_eyebrow">Människorna</p>
+        <h2 id="h-who" data-i18n="who_h">Vilka vi är</h2>
+        <ul class="people">
+            <li><strong>Amanda Thingvall</strong><span data-i18n="who_1">Innehåll och ämneskunskap</span></li>
+            <li><strong>Konrad Persson</strong><span data-i18n="who_2">Teknik och design</span></li>
+        </ul>
+    </section>
+
+    <section class="cta" aria-labelledby="h-contact">
+        <h2 id="h-contact" data-i18n="cta_h">Hör av dig</h2>
+        <p data-i18n="cta_p">Vill du följa arbetet, bidra med kunskap eller samarbeta? Vi vill gärna höra från föräldrar, barnmorskor, forskare och alla andra som bryr sig om frågan.</p>
+        <p><a class="button" data-contact href="mailto:konrad@konradpersson.se?subject=Evidea" data-i18n="cta_btn">Skriv till oss</a></p>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="grid">
+        <div style="--span: 6">
+            <a class="logo" href="../" data-i18n-aria="home" aria-label="Evidea, till startsidan"><img src="../assets/logo-mark.png" alt="" width="220" height="168" loading="lazy"><span>Evidea</span></a>
+            <p class="tagline" data-i18n="tagline">Från påstående till källa</p>
+            <p data-i18n="footer_about">En öppen plattform under uppbyggnad för neutral och källgranskad kunskap om graviditet och förlossning.</p>
+        </div>
+        <div style="--span: 3">
+            <h2 data-i18n="footer_pages">Sidor</h2>
+            <ul>
+                <li><a href="../" data-i18n="nav_start">Start</a></li>
+                <li><a href="../om/" data-i18n="nav_about">Om Evidea</a></li>
+                <li><a href="../artiklar/hemma-eller-pa-sjukhus/" data-i18n="nav_article">Artikel</a></li>
+                <li><a href="../varumarke/" data-i18n="nav_brand">Varumärke</a></li>
+            </ul>
+        </div>
+        <div style="--span: 3">
+            <h2 data-i18n="footer_contact">Kontakt</h2>
+            <ul>
+                <li><a data-contact href="mailto:konrad@konradpersson.se?subject=Evidea" data-i18n="footer_contact_link">Skriv till oss</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="legal">
+        <span>© 2026 Evidea</span>
+        <span data-i18n="footer_status">Evidea är under utveckling.</span>
+    </div>
+</footer>
+
+<p class="sr-only" role="status" aria-live="polite" id="language-announcement"></p>
+
+<script>
+/* English for this page. The keys match the data-i18n attributes in the markup above. */
+window.EVIDEA_EN = {
+    "title": "About Evidea | From claim to source",
+    "description": "Evidea is an open platform in the making for neutral, source-verified knowledge about pregnancy and birth. What we do, how we work and who we are.",
+    "eyebrow": "About Evidea",
+    "h1": "From claim to source",
+    "lead": "<strong>Evidea</strong> is an open platform in the making. We gather the research on pregnancy and birth, show where it comes from and make it understandable. We begin with the choice of where to give birth.",
+    "why_eyebrow": "Background",
+    "why_h": "Why Evidea is needed",
+    "why_p1": "Anyone looking for answers before a birth meets forums, headlines, opinions and single studies that contradict each other. It is hard to see what rests on research, what is opinion and what nobody has studied yet.",
+    "why_p2": "The research exists, but it is scattered, often written for other researchers and sometimes locked behind paywalls. Evidea wants to make it possible to follow a claim back to the source behind it, and to see what that source actually says.",
+    "quote_1": "We show the evidence.",
+    "quote_2": "The conclusion is yours.",
+    "promise_eyebrow": "Promises",
+    "promise_h": "Three things you should be able to rely on",
+    "pr1_t": "Source-verified",
+    "pr1_b": "Every claim leads to its source. You should be able to see who studied what, how and when.",
+    "pr2_t": "Neutral",
+    "pr2_b": "Evidea is not a voice in a medical debate. We report what the research shows, also when the results point in different directions.",
+    "pr3_t": "Open",
+    "pr3_b": "The knowledge should be freely available to everyone, with no login and no paywall.",
+    "how_eyebrow": "Method",
+    "how_h": "How we work",
+    "st1_t": "Gather",
+    "st1_b": "We gather studies, guidelines and lived experience that bear on a question.",
+    "st2_t": "Describe",
+    "st2_b": "We describe each source: what kind of study it is, who took part, where it was done and whether it is peer reviewed.",
+    "st3_t": "Connect",
+    "st3_b": "We connect the sources into a map that shows how the knowledge fits together.",
+    "st4_t": "Show the gaps",
+    "st4_b": "We also say where research has no answers. That nobody knows yet is knowledge too.",
+    "how_link": "See what it looks like in an article",
+    "not_eyebrow": "Limits",
+    "not_h": "What Evidea is not",
+    "not_p1": "Evidea is not a care provider and gives no medical advice. We do not choose for you, and we do not advocate one place of birth over another.",
+    "not_p2": "Decisions about your own care are made by you together with your midwife or doctor. Evidea wants you to be able to enter that conversation with the evidence in front of you.",
+    "now_eyebrow": "Status",
+    "now_h": "Where we are now",
+    "now_p1": "Evidea is in development. What exists today is a first look: the start page, this page and a first article that shows how we want to present a source. The knowledge map is being built step by step.",
+    "who_eyebrow": "The people",
+    "who_h": "Who we are",
+    "who_1": "Content and subject knowledge",
+    "who_2": "Technology and design",
+    "cta_h": "Get in touch",
+    "cta_p": "Would you like to follow the work, contribute knowledge or collaborate? We would love to hear from parents, midwives, researchers and anyone else who cares about the question.",
+    "cta_btn": "Write to us"
+};
+</script>
+<script src="../assets/site.js"></script>
+</body>
+</html>
