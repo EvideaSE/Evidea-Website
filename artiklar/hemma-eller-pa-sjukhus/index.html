@@ -1,0 +1,273 @@
+<!doctype html>
+<!--
+  Evidea: article page. Also the pattern for further articles: eyebrow, source panel, claims, findings, limits.
+  Hand-written, no build step, no third-party requests. Colours, type and components
+  come from assets/brand.css, the layout from assets/site.css.
+  Swedish is the default and lives in the markup. English for this page is in the
+  EVIDEA_EN object at the bottom, and for the shared header and footer in assets/site.js.
+  When you change a Swedish text, change its English twin too.
+-->
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FBF7EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E141A" media="(prefers-color-scheme: dark)">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Hemma eller på sjukhus: vad säger den största studien? | Evidea</title>
+<meta name="description" content="Två vanliga påståenden om var det är säkert att föda, följda tillbaka till samma källa: studien Birthplace in England med 64 538 kvinnor.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Evidea">
+<meta property="og:url" content="https://evidea.se/artiklar/hemma-eller-pa-sjukhus/">
+<meta property="og:title" content="Hemma eller på sjukhus: vad säger den största studien? | Evidea">
+<meta property="og:description" content="Två vanliga påståenden om var det är säkert att föda, följda tillbaka till samma källa: studien Birthplace in England med 64 538 kvinnor.">
+<meta property="og:locale" content="sv_SE">
+<link rel="canonical" href="https://evidea.se/artiklar/hemma-eller-pa-sjukhus/">
+<link rel="alternate" hreflang="sv" href="https://evidea.se/artiklar/hemma-eller-pa-sjukhus/">
+<link rel="alternate" hreflang="en" href="https://evidea.se/artiklar/hemma-eller-pa-sjukhus/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://evidea.se/artiklar/hemma-eller-pa-sjukhus/">
+<link rel="icon" type="image/png" href="../../assets/logo-mark.png">
+<link rel="preload" href="../../assets/fonts/literata.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/brand.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<noscript><style>.lang { display: none; }</style></noscript>
+</head>
+<body>
+<a class="button skip" href="#main" data-i18n="skip">Hoppa till innehållet</a>
+
+<header class="site-header">
+    <a class="logo" href="../../" data-i18n-aria="home" aria-label="Evidea, till startsidan"><img src="../../assets/logo-mark.png" alt="" width="220" height="168"><span>Evidea</span></a>
+    <nav data-i18n-aria="nav_label" aria-label="Huvudmeny">
+        <ul>
+            <li><a href="../../" data-i18n="nav_start">Start</a></li>
+            <li><a href="../../om/" data-i18n="nav_about">Om Evidea</a></li>
+            <li><a href="../../artiklar/hemma-eller-pa-sjukhus/" aria-current="page" data-i18n="nav_article">Artikel</a></li>
+            <li><a href="../../varumarke/" data-i18n="nav_brand">Varumärke</a></li>
+        </ul>
+    </nav>
+    <div class="lang" role="group" data-i18n-aria="language_label" aria-label="Välj språk">
+        <button type="button" data-lang="sv" lang="sv" aria-pressed="true" aria-label="Svenska">SV</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false" aria-label="English">EN</button>
+    </div>
+</header>
+
+<main id="main">
+<article>
+
+    <header class="article-head">
+        <svg class="graph" viewBox="0 0 360 280" aria-hidden="true">
+            <g fill="none" stroke="var(--color-line)" stroke-width="1.5">
+                <path d="M200 140 96 70M200 140 300 84M200 140 270 226M200 140 110 214M200 140 44 150M96 70 150 22M300 84 334 30M270 226 334 196M110 214 60 256"/>
+            </g>
+            <g fill="var(--color-line)">
+                <circle cx="150" cy="22" r="6"/><circle cx="334" cy="30" r="7"/><circle cx="334" cy="196" r="5"/><circle cx="60" cy="256" r="6"/><circle cx="44" cy="150" r="8"/>
+            </g>
+            <circle cx="96" cy="70" r="11" fill="var(--color-secondary)" opacity=".55"/>
+            <circle cx="300" cy="84" r="13" fill="var(--color-sand)" stroke="var(--color-line)"/>
+            <circle cx="270" cy="226" r="10" fill="var(--color-sage)" opacity=".7"/>
+            <circle cx="110" cy="214" r="12" fill="var(--color-secondary)" opacity=".55"/>
+            <circle cx="200" cy="140" r="30" fill="none" stroke="var(--color-primary)" stroke-width="1.5"/>
+            <circle cx="200" cy="140" r="22" fill="var(--color-primary)"/>
+        </svg>
+        <p class="eyebrow caps" data-i18n="eyebrow">Födelseplats · Kohortstudie</p>
+        <h1 data-i18n="h1">Hemma eller på sjukhus: vad säger den största studien?</h1>
+        <p class="lead" data-i18n-html="lead">Två påståenden möts ofta i samtal om var man ska föda. Båda hänvisar till forskning. Vi följer dem tillbaka till samma källa, studien <cite lang="en">Birthplace in England</cite>, och ser vad den faktiskt visar.</p>
+        <p class="byline"><span>Evidea</span><time datetime="2026-12-15" data-i18n="date">15 december 2026</time><span data-i18n="readtime">5 minuters läsning</span></p>
+    </header>
+
+    <div class="article-body">
+        <div class="prose">
+
+            <div class="message"><p data-i18n-html="notice"><strong>En första artikel.</strong> Den visar hur Evidea presenterar en källa. Den ger inga medicinska råd och ersätter inte ett samtal med din barnmorska eller läkare.</p></div>
+
+            <h2 data-i18n="claims_h">Påståendena</h2>
+            <ul class="claims">
+                <li data-i18n="claim_1">Det är lika säkert att föda hemma som på sjukhus.</li>
+                <li data-i18n="claim_2">Det är farligare att föda hemma.</li>
+            </ul>
+            <p data-i18n="claims_p">Båda meningarna förekommer i debatten, och båda kan stödja sig på samma studie. Vilken av dem man hamnar i beror på vilken del av resultatet man läser.</p>
+
+            <h2 data-i18n="source_h">Källan</h2>
+            <p data-i18n-html="source_p1"><cite lang="en">Birthplace in England</cite> är en prospektiv kohortstudie som publicerades i tidskriften BMJ 2011. Forskarna följde 64&nbsp;538 friska kvinnor med låg risk för komplikationer, som födde i England mellan april 2008 och april 2010.</p>
+            <p data-i18n-html="source_p2">Kvinnorna jämfördes efter var de <em>planerade</em> att föda när förlossningen började: hemma, på en fristående barnmorskeenhet, på en barnmorskeenhet i anslutning till ett sjukhus eller på en förlossningsklinik.</p>
+            <p data-i18n="source_p3">Det forskarna mätte var ett sammansatt mått på allvarliga utfall för barnet: dödsfall under förlossningen eller under den första levnadsveckan, och vissa tillstånd och skador som hänger ihop med förlossningen, till exempel påverkan på hjärnan hos det nyfödda barnet.</p>
+
+            <h2 data-i18n="found_h">Vad studien fann</h2>
+            <p data-i18n-html="found_p1">Allvarliga utfall var ovanliga oavsett plats: 4,3 per 1&nbsp;000 födslar i hela gruppen (95&nbsp;% konfidensintervall 3,3 till 5,5).</p>
+            <p data-i18n="found_p2">Skillnaderna berodde på om kvinnan hade fött barn tidigare.</p>
+            <figure class="table-wrap">
+                <table>
+                    <caption data-i18n="tb_caption">Planerad födelseplats jämfört med förlossningsklinik</caption>
+                    <thead>
+                        <tr><td></td><th scope="col" data-i18n="tb_c1">Förstföderskor</th><th scope="col" data-i18n="tb_c2">Omföderskor</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row" data-i18n="tb_r1">Allvarliga utfall för barnet, planerad hemförlossning</th><td data-i18n-html="tb_r1a">Högre: 9,3 mot 5,3 per 1&nbsp;000 (justerad oddskvot 1,75; 95&nbsp;% KI 1,07 till 2,86)</td><td data-i18n="tb_none">Ingen säkerställd skillnad</td></tr>
+                        <tr><th scope="row" data-i18n="tb_r2">Allvarliga utfall för barnet, barnmorskeenhet</th><td data-i18n="tb_none">Ingen säkerställd skillnad</td><td data-i18n="tb_none">Ingen säkerställd skillnad</td></tr>
+                        <tr><th scope="row" data-i18n="tb_r3">Ingrepp under förlossningen</th><td data-i18n="tb_fewer">Färre utanför förlossningsklinik</td><td data-i18n="tb_fewer">Färre utanför förlossningsklinik</td></tr>
+                        <tr><th scope="row" data-i18n="tb_r4">Flyttades till förlossningsklinik</th><td data-i18n-html="tb_r4a">36 till 45&nbsp;%</td><td data-i18n-html="tb_r4b">9 till 13&nbsp;%</td></tr>
+                    </tbody>
+                </table>
+                <figcaption data-i18n="tb_note">KI betyder konfidensintervall. Andelen som flyttades varierar med var kvinnan planerade att föda.</figcaption>
+            </figure>
+
+            <h2 data-i18n="back_h">Tillbaka till påståendena</h2>
+            <p data-i18n-html="back_p1"><strong>”Lika säkert”</strong> stämmer med studien för omföderskor med låg risk, och för barnmorskeenheter. För förstföderskor som planerade att föda hemma stämmer det inte: risken för barnet var högre, även om den i absoluta tal var låg.</p>
+            <p data-i18n-html="back_p2"><strong>”Farligare”</strong> stämmer för just den gruppen, men inte som allmän beskrivning. Den som bara citerar oddskvoten 1,75 utelämnar att det handlar om ungefär 9 jämfört med 5 barn av 1&nbsp;000, och att ingen säkerställd skillnad syntes hos omföderskor.</p>
+            <blockquote class="pullquote"><span data-i18n="quote_1">Samma studie.</span><span data-i18n="quote_2">Två rubriker.</span><span data-i18n="quote_3">Båda utelämnar något.</span></blockquote>
+
+            <h2 data-i18n="limits_h">Vad studien inte säger</h2>
+            <ul>
+                <li data-i18n-html="lim_1"><strong>Den säger inget om Sverige.</strong> Studien gjordes i England, där hemförlossning och barnmorskeenheter är en del av den offentliga vården. Resultaten kan inte utan vidare föras över till ett land där vården är organiserad på ett annat sätt.</li>
+                <li data-i18n-html="lim_2"><strong>Den gäller friska kvinnor med låg risk.</strong> Kvinnorna väntade ett barn och födde i fullgången tid. Planerade kejsarsnitt ingick inte.</li>
+                <li data-i18n-html="lim_3"><strong>Den jämför planerad plats, inte faktisk plats.</strong> En kvinna som planerade att föda hemma och flyttades till sjukhus räknas till hemgruppen.</li>
+                <li data-i18n-html="lim_4"><strong>Den är en observationsstudie.</strong> Kvinnorna valde själva var de ville föda. Forskarna justerade för kända skillnader mellan grupperna, men andra skillnader kan finnas kvar.</li>
+                <li data-i18n-html="lim_5"><strong>Den mäter flera utfall som ett.</strong> Varje enskilt allvarligt utfall är så sällsynt att forskarna slog ihop dem. Studien kan därför inte säga något säkert om vart och ett.</li>
+            </ul>
+
+            <h2 data-i18n="ask_h">Frågor att ta med sig</h2>
+            <ul>
+                <li data-i18n="ask_1">Har jag fött barn tidigare?</li>
+                <li data-i18n="ask_2">Vilka alternativ finns där jag bor, och hur långt är det till närmaste förlossningsklinik?</li>
+                <li data-i18n="ask_3">Hur går en överflyttning till, och hur vanlig är den?</li>
+                <li data-i18n="ask_4">Vad är viktigt för mig under förlossningen?</li>
+            </ul>
+
+            <h2 data-i18n="ref_h">Källa</h2>
+            <p class="sources" lang="en">Birthplace in England Collaborative Group. Perinatal and maternal outcomes by planned place of birth for healthy women with low risk pregnancies: the Birthplace in England national prospective cohort study. <cite>BMJ</cite> 2011;343:d7400. <a href="https://doi.org/10.1136/bmj.d7400">doi:10.1136/bmj.d7400</a></p>
+
+        </div>
+
+        <aside class="source-panel" aria-labelledby="h-panel">
+            <h2 id="h-panel" data-i18n="panel_h">Källan i korthet</h2>
+            <p><span class="badge" data-i18n="badge">Referentgranskad</span></p>
+            <dl class="metadata">
+                <dt data-i18n="md_topic">Ämne</dt><dd data-i18n="md_topic_v">Födelseplats</dd>
+                <dt data-i18n="md_cat">Kategori</dt><dd data-i18n="md_cat_v">Prospektiv kohortstudie</dd>
+                <dt data-i18n="md_sample">Urval</dt><dd data-i18n-html="md_sample_v">64&nbsp;538 kvinnor</dd>
+                <dt data-i18n="md_region">Region</dt><dd>England</dd>
+                <dt data-i18n="md_data">Data</dt><dd>2008–2010</dd>
+                <dt data-i18n="md_year">År</dt><dd>2011</dd>
+                <dt data-i18n="md_journal">Tidskrift</dt><dd>BMJ</dd>
+                <dt>DOI</dt><dd>10.1136/bmj.d7400</dd>
+                <dt data-i18n="md_licence">Licens</dt><dd>CC BY-NC 2.0</dd>
+            </dl>
+            <ul class="graph-nodes">
+                <li><span class="node study" aria-hidden="true"></span><span data-i18n="node_study">Studie</span></li>
+                <li><span class="node topic" aria-hidden="true"></span><span data-i18n="node_topic">Ämne</span></li>
+                <li><span class="node region" aria-hidden="true"></span><span data-i18n="node_region">Region</span></li>
+            </ul>
+            <a class="button secondary" href="https://doi.org/10.1136/bmj.d7400" data-i18n="panel_btn">Läs studien</a>
+        </aside>
+    </div>
+
+</article>
+</main>
+
+<footer class="site-footer">
+    <div class="grid">
+        <div style="--span: 6">
+            <a class="logo" href="../../" data-i18n-aria="home" aria-label="Evidea, till startsidan"><img src="../../assets/logo-mark.png" alt="" width="220" height="168" loading="lazy"><span>Evidea</span></a>
+            <p class="tagline" data-i18n="tagline">Från påstående till källa</p>
+            <p data-i18n="footer_about">En öppen plattform under uppbyggnad för neutral och källgranskad kunskap om graviditet och förlossning.</p>
+        </div>
+        <div style="--span: 3">
+            <h2 data-i18n="footer_pages">Sidor</h2>
+            <ul>
+                <li><a href="../../" data-i18n="nav_start">Start</a></li>
+                <li><a href="../../om/" data-i18n="nav_about">Om Evidea</a></li>
+                <li><a href="../../artiklar/hemma-eller-pa-sjukhus/" data-i18n="nav_article">Artikel</a></li>
+                <li><a href="../../varumarke/" data-i18n="nav_brand">Varumärke</a></li>
+            </ul>
+        </div>
+        <div style="--span: 3">
+            <h2 data-i18n="footer_contact">Kontakt</h2>
+            <ul>
+                <li><a data-contact href="mailto:konrad@konradpersson.se?subject=Evidea" data-i18n="footer_contact_link">Skriv till oss</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="legal">
+        <span>© 2026 Evidea</span>
+        <span data-i18n="footer_status">Evidea är under utveckling.</span>
+    </div>
+</footer>
+
+<p class="sr-only" role="status" aria-live="polite" id="language-announcement"></p>
+
+<script>
+/* English for this page. The keys match the data-i18n attributes in the markup above. */
+window.EVIDEA_EN = {
+    "title": "At home or in hospital: what does the largest study say? | Evidea",
+    "description": "Two common claims about where it is safe to give birth, followed back to the same source: the Birthplace in England study of 64,538 women.",
+    "eyebrow": "Place of birth · Cohort study",
+    "h1": "At home or in hospital: what does the largest study say?",
+    "lead": "Two claims often meet in conversations about where to give birth. Both refer to research. We follow them back to the same source, the <cite>Birthplace in England</cite> study, and look at what it actually shows.",
+    "date": "15 December 2026",
+    "readtime": "5 minute read",
+    "notice": "<strong>A first article.</strong> It shows how Evidea presents a source. It gives no medical advice and does not replace a conversation with your midwife or doctor.",
+    "claims_h": "The claims",
+    "claim_1": "Giving birth at home is just as safe as in hospital.",
+    "claim_2": "Giving birth at home is more dangerous.",
+    "claims_p": "Both sentences appear in the debate, and both can lean on the same study. Which one you end up with depends on which part of the result you read.",
+    "source_h": "The source",
+    "source_p1": "<cite>Birthplace in England</cite> is a prospective cohort study published in the BMJ in 2011. The researchers followed 64,538 healthy women at low risk of complications who gave birth in England between April 2008 and April 2010.",
+    "source_p2": "The women were compared by where they <em>planned</em> to give birth when labour began: at home, in a freestanding midwifery unit, in a midwifery unit alongside a hospital, or in an obstetric unit.",
+    "source_p3": "What the researchers measured was a composite of serious outcomes for the baby: death during labour or in the first week of life, and certain conditions and injuries related to birth, such as effects on the newborn’s brain.",
+    "found_h": "What the study found",
+    "found_p1": "Serious outcomes were rare wherever the birth was planned: 4.3 per 1,000 births in the whole group (95% confidence interval 3.3 to 5.5).",
+    "found_p2": "The differences depended on whether the woman had given birth before.",
+    "tb_caption": "Planned place of birth compared with an obstetric unit",
+    "tb_c1": "First baby",
+    "tb_c2": "Second or later baby",
+    "tb_r1": "Serious outcomes for the baby, planned home birth",
+    "tb_r1a": "Higher: 9.3 versus 5.3 per 1,000 (adjusted odds ratio 1.75; 95% CI 1.07 to 2.86)",
+    "tb_none": "No significant difference",
+    "tb_r2": "Serious outcomes for the baby, midwifery unit",
+    "tb_r3": "Interventions during labour",
+    "tb_fewer": "Fewer outside obstetric units",
+    "tb_r4": "Transferred to an obstetric unit",
+    "tb_r4a": "36 to 45%",
+    "tb_r4b": "9 to 13%",
+    "tb_note": "CI means confidence interval. The share who were transferred varies with where the woman planned to give birth.",
+    "back_h": "Back to the claims",
+    "back_p1": "<strong>“Just as safe”</strong> matches the study for low-risk women who have given birth before, and for midwifery units. For women having their first baby who planned a home birth it does not: the risk to the baby was higher, even though it was low in absolute terms.",
+    "back_p2": "<strong>“More dangerous”</strong> is true for that particular group, but not as a general description. Quoting only the odds ratio of 1.75 leaves out that it concerns roughly 9 compared with 5 babies in 1,000, and that no significant difference was seen for women who had given birth before.",
+    "quote_1": "The same study.",
+    "quote_2": "Two headlines.",
+    "quote_3": "Both leave something out.",
+    "limits_h": "What the study does not say",
+    "lim_1": "<strong>It says nothing about Sweden.</strong> The study was done in England, where home birth and midwifery units are part of public health care. The results cannot simply be carried over to a country where care is organised differently.",
+    "lim_2": "<strong>It covers healthy women at low risk.</strong> The women were expecting one baby and gave birth at term. Planned caesarean sections were not included.",
+    "lim_3": "<strong>It compares planned place, not actual place.</strong> A woman who planned to give birth at home and was transferred to hospital counts in the home group.",
+    "lim_4": "<strong>It is an observational study.</strong> The women chose for themselves where to give birth. The researchers adjusted for known differences between the groups, but other differences may remain.",
+    "lim_5": "<strong>It measures several outcomes as one.</strong> Each serious outcome is so rare on its own that the researchers combined them. The study therefore cannot say anything certain about each one.",
+    "ask_h": "Questions to take with you",
+    "ask_1": "Have I given birth before?",
+    "ask_2": "What options exist where I live, and how far is it to the nearest obstetric unit?",
+    "ask_3": "How does a transfer work, and how common is it?",
+    "ask_4": "What matters to me during the birth?",
+    "ref_h": "Source",
+    "panel_h": "The source in brief",
+    "badge": "Peer reviewed",
+    "md_topic": "Topic",
+    "md_topic_v": "Place of birth",
+    "md_cat": "Category",
+    "md_cat_v": "Prospective cohort study",
+    "md_sample": "Sample",
+    "md_sample_v": "64,538 women",
+    "md_region": "Region",
+    "md_data": "Data",
+    "md_year": "Year",
+    "md_journal": "Journal",
+    "md_licence": "Licence",
+    "node_study": "Study",
+    "node_topic": "Topic",
+    "node_region": "Region",
+    "panel_btn": "Read the study"
+};
+</script>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

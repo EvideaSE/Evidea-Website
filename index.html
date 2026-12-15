@@ -4,6 +4,8 @@
   Swedish is the default and lives in the markup below. English lives in the EN object
   in the script at the bottom. When you change a Swedish text, change its English twin too.
   The animated scene is a pared-down version of the engine in /demo/.
+  Fonts and colours follow the brand in assets/brand.css. This page keeps its own styles,
+  because the scene changes the colours of the panels while you scroll.
 -->
 <html lang="sv">
 <head>
@@ -24,27 +26,32 @@
 <link rel="alternate" hreflang="sv" href="https://evidea.se/">
 <link rel="alternate" hreflang="en" href="https://evidea.se/?lang=en">
 <link rel="alternate" hreflang="x-default" href="https://evidea.se/">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%23FAD59B'/%3E%3Cstop offset='1' stop-color='%233B7DA6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='30' fill='url(%23g)'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="preload" href="assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" type="image/png" href="assets/logo-mark.png">
+<link rel="preload" href="assets/fonts/literata.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* Fonts are self-hosted (SIL Open Font License), so the page makes no third-party requests. */
-@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 500 600; font-display: swap; src: url(assets/fonts/cormorant-garamond.woff2) format('woff2'); }
-@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 400 500; font-display: swap; src: url(assets/fonts/cormorant-garamond-italic.woff2) format('woff2'); }
-@font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 400 700; font-display: swap; src: url(assets/fonts/plus-jakarta-sans.woff2) format('woff2'); }
+@font-face { font-family: 'Literata'; font-style: normal; font-weight: 200 900; font-display: swap; src: url(assets/fonts/literata.woff2) format('woff2'); }
+@font-face { font-family: 'Literata'; font-style: italic; font-weight: 200 900; font-display: swap; src: url(assets/fonts/literata-italic.woff2) format('woff2'); }
+@font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 200 800; font-display: swap; src: url(assets/fonts/plus-jakarta-sans.woff2) format('woff2'); }
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url(assets/fonts/ibm-plex-mono-500.woff2) format('woff2'); }
 
 :root {
     color-scheme: light;
-    --font-serif: 'Cormorant Garamond', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
-    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    /* The brand's three typefaces (see assets/brand.css): Literata for headings and text,
+       Plus Jakarta Sans for buttons and labels, IBM Plex Mono for eyebrows. */
+    --font-serif: 'Literata', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+    --radius: .5rem;
 
     /* These seven follow the scene. The script swaps them at the boundary between two acts. */
-    --text-primary: #1A3C5A;
-    --text-secondary: #3B6482;
-    --card-bg: rgba(251, 249, 244, 0.86);
+    --text-primary: #0F2F4F;
+    --text-secondary: #34506B;
+    --card-bg: rgba(251, 247, 239, 0.88);
     --card-border: rgba(255, 255, 255, 0.88);
-    --accent-btn: #28628E;
-    --accent-btn-text: #FAF8F5;
+    --accent-btn: #0F2F4F;
+    --accent-btn-text: #FBF7EF;
     --badge-bg: rgba(255, 255, 255, 0.65);
 
     --gutter: clamp(1.1rem, 4.5vw, 3.5rem);
@@ -56,9 +63,9 @@
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
 body {
     margin: 0;
-    font-family: var(--font-sans);
+    font-family: var(--font-serif);
     font-size: 1rem;
-    line-height: 1.65;
+    line-height: 1.5;
     color: var(--text-primary);
     -webkit-font-smoothing: antialiased;
     -webkit-tap-highlight-color: transparent;
@@ -71,7 +78,7 @@ a { color: inherit; }
 button { font: inherit; color: inherit; cursor: pointer; }
 :focus-visible { outline: 3px solid var(--accent-btn); outline-offset: 3px; }
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.skip-link { position: fixed; top: .75rem; left: 1rem; z-index: 50; padding: .6rem 1rem; border-radius: 999px; background: #132A42; color: #fff; transform: translateY(-300%); }
+.skip-link { position: fixed; top: .75rem; left: 1rem; z-index: 50; padding: .6rem 1rem; border-radius: var(--radius); background: #0F2F4F; color: #FBF7EF; font-family: var(--font-sans); transform: translateY(-300%); }
 .skip-link:focus { transform: none; }
 
 /* ---------- Scene layers ---------- */
@@ -98,24 +105,24 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .top > * { pointer-events: auto; }
 /* On small screens the bar scrolls away with the page instead of floating over the text. */
 @media (max-width: 899px) { .top { position: absolute; } }
-.brand { display: inline-flex; align-items: center; gap: .6rem; padding: .45rem 1rem .45rem .55rem; border-radius: 999px; text-decoration: none; color: var(--text-primary); }
-.brand__mark { width: 1.75rem; height: 1.75rem; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, #FAD59B, #3B7DA6); box-shadow: inset 0 1px 3px rgba(0, 0, 0, .15); }
-.brand__mark::after { content: ''; width: .6rem; height: .6rem; border-radius: 50%; background: #fff; }
-.brand__name { font-family: var(--font-serif); font-weight: 600; font-size: 1.3rem; letter-spacing: .06em; line-height: 1; }
+.brand { display: inline-flex; align-items: center; gap: .6rem; padding: .35rem 1rem .35rem .4rem; border-radius: var(--radius); text-decoration: none; color: var(--text-primary); }
+/* The symbol is drawn for light surfaces, so it keeps a paper-coloured plate in every act. */
+.brand__mark { display: block; height: 2.1rem; width: auto; padding: .2rem .3rem; border-radius: calc(var(--radius) / 2); background: #FBF7EF; }
+.brand__name { font-family: var(--font-serif); font-weight: 700; font-size: 1.3rem; line-height: 1; }
 
-.acts { display: none; gap: .25rem; padding: .35rem; border-radius: 999px; }
-.acts a { display: inline-flex; align-items: center; gap: .45rem; padding: .4rem .95rem; border-radius: 999px; font-size: .78rem; font-weight: 600; text-decoration: none; color: var(--text-primary); transition: background-color .3s ease, color .3s ease; }
+.acts { display: none; gap: .25rem; padding: .3rem; border-radius: var(--radius); }
+.acts a { display: inline-flex; align-items: center; gap: .45rem; padding: .45rem .9rem; border-radius: calc(var(--radius) / 2); font-family: var(--font-sans); font-size: .75rem; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; color: var(--text-primary); transition: background-color .3s ease, color .3s ease; }
 .acts a span { opacity: .65; font-variant-numeric: tabular-nums; }
 .acts a:hover { background: var(--badge-bg); }
 .acts a[aria-current="true"] { background: var(--accent-btn); color: var(--accent-btn-text); }
 @media (min-width: 900px) { .acts { display: flex; } }
 
 .tools { display: flex; align-items: center; gap: .5rem; }
-.status { display: none; align-items: center; gap: .5rem; padding: .5rem .95rem; border-radius: 999px; font-size: .72rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--text-secondary); }
-.status::before { content: ''; width: .5rem; height: .5rem; border-radius: 50%; background: #F2A65A; }
+.status { display: none; align-items: center; gap: .5rem; padding: .55rem .9rem; border-radius: var(--radius); font-family: var(--font-mono); font-size: .72rem; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--text-secondary); }
+.status::before { content: ''; width: .5rem; height: .5rem; border-radius: 50%; background: #F08A24; }
 @media (min-width: 560px) { .status { display: inline-flex; } }
-.lang { display: flex; gap: .15rem; padding: .3rem; border-radius: 999px; }
-.lang button { min-width: 2.6rem; min-height: 2.1rem; padding: 0 .7rem; border: 0; border-radius: 999px; background: transparent; font-size: .75rem; font-weight: 700; letter-spacing: .06em; color: var(--text-primary); transition: background-color .3s ease, color .3s ease; }
+.lang { display: flex; gap: .15rem; padding: .3rem; border-radius: var(--radius); }
+.lang button { min-width: 2.6rem; min-height: 2.1rem; padding: 0 .7rem; border: 0; border-radius: calc(var(--radius) / 2); background: transparent; font-family: var(--font-sans); font-size: .75rem; font-weight: 500; letter-spacing: .06em; color: var(--text-primary); transition: background-color .3s ease, color .3s ease; }
 .lang button:hover { background: var(--badge-bg); }
 .lang button[aria-pressed="true"] { background: var(--accent-btn); color: var(--accent-btn-text); }
 
@@ -134,15 +141,16 @@ main { position: relative; z-index: 2; }
 /* On upright phones the hero panel sits low, so the rising sun shows above it. */
 @media (max-aspect-ratio: 3/4) { .act--dawn { align-items: flex-end; } }
 
-.card { width: 100%; max-width: 36rem; padding: clamp(1.4rem, 4vw, 2.5rem); border-radius: 1.75rem; }
+.card { width: 100%; max-width: 38rem; padding: clamp(1.4rem, 4vw, 2.5rem); border-radius: calc(var(--radius) * 2); }
 .act--stars .card { max-width: 50rem; }
 .card > * + * { margin-top: 1.1rem; }
 
-.eyebrow { display: inline-flex; align-items: center; gap: .6rem; padding: .3rem .85rem .3rem .3rem; border-radius: 999px; background: var(--badge-bg); font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--text-secondary); }
-.eyebrow b { display: grid; place-items: center; width: 1.55rem; height: 1.55rem; border-radius: 50%; background: var(--accent-btn); color: var(--accent-btn-text); font-size: .78rem; letter-spacing: 0; }
+.eyebrow { display: flex; align-items: center; gap: .6rem; font-family: var(--font-mono); font-size: .78rem; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--text-secondary); }
+.eyebrow b { font-weight: 500; }
+.eyebrow b::after { content: ' ·'; }
 
-.headline { font-family: var(--font-serif); font-weight: 600; font-size: clamp(2.25rem, 5.4vw, 3.9rem); line-height: 1.06; letter-spacing: -.012em; text-wrap: balance; }
-h2.headline { font-size: clamp(2rem, 4.6vw, 3.25rem); }
+.headline { font-family: var(--font-serif); font-weight: 700; font-size: clamp(1.9rem, 4.2vw, 3.15rem); line-height: 1.15; letter-spacing: -.015em; text-wrap: balance; }
+h2.headline { font-size: clamp(1.7rem, 3.4vw, 2.4rem); letter-spacing: -.01em; }
 .headline em { font-weight: 400; }
 .lede { font-size: clamp(1rem, 1.35vw, 1.125rem); color: var(--text-secondary); text-wrap: pretty; }
 .lede strong { color: var(--text-primary); font-weight: 600; }
@@ -150,15 +158,21 @@ h2.headline { font-size: clamp(2rem, 4.6vw, 3.25rem); }
 
 .points { display: grid; gap: .75rem; padding-top: .35rem; }
 @media (min-width: 640px) { .points { grid-template-columns: repeat(3, 1fr); gap: .9rem; } }
-.points li { padding: .85rem 1rem; border-radius: 1rem; background: var(--badge-bg); font-size: .85rem; line-height: 1.5; color: var(--text-secondary); }
-.points strong { display: block; margin-bottom: .15rem; font-family: var(--font-serif); font-size: 1.2rem; font-weight: 600; line-height: 1.2; color: var(--text-primary); }
+.points li { padding: .85rem 1rem; border-radius: var(--radius); background: var(--badge-bg); font-size: .9rem; line-height: 1.5; color: var(--text-secondary); }
+.points strong { display: block; margin-bottom: .15rem; font-family: var(--font-serif); font-size: 1.1rem; font-weight: 700; line-height: 1.2; color: var(--text-primary); }
 
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .9rem 1.1rem; padding-top: .35rem; }
-.btn { display: inline-flex; align-items: center; gap: .6rem; min-height: 2.9rem; padding: .7rem 1.4rem; border: 0; border-radius: 999px; background: var(--accent-btn); color: var(--accent-btn-text); font-size: .9rem; font-weight: 600; text-decoration: none; box-shadow: 0 6px 16px -6px rgba(15, 38, 66, .45); transition: transform .3s ease, box-shadow .3s ease, background-color .6s ease, color .6s ease; }
+.btn { display: inline-flex; align-items: center; gap: .6rem; min-height: 2.9rem; padding: .7rem 1.25rem; border: 2px solid var(--accent-btn); border-radius: var(--radius); background: var(--accent-btn); color: var(--accent-btn-text); font-family: var(--font-sans); font-size: .8rem; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; box-shadow: 0 6px 16px -6px rgba(15, 38, 66, .45); transition: transform .3s ease, box-shadow .3s ease, background-color .6s ease, color .6s ease; }
 .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 22px -8px rgba(15, 38, 66, .55); }
+.btn--quiet { background: transparent; color: var(--text-primary); box-shadow: none; }
+.btn--quiet:hover { box-shadow: none; }
 .btn svg { width: 1rem; height: 1rem; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
-.foot { position: relative; z-index: 2; padding: 0 var(--gutter) calc(1.5rem + var(--safe-b)); font-size: .75rem; text-align: center; color: var(--text-secondary); transition: color .6s ease; }
+.foot { position: relative; z-index: 2; display: grid; gap: .6rem; justify-items: center; padding: 0 var(--gutter) calc(1.5rem + var(--safe-b)); font-size: .8rem; text-align: center; color: var(--text-secondary); transition: color .6s ease; }
+.foot__tagline { font-style: italic; font-size: 1.05rem; color: var(--text-primary); }
+.foot ul { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.5rem; }
+.foot a { font-family: var(--font-sans); font-size: .75rem; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; color: var(--text-primary); }
+.foot a:hover { text-decoration: underline; text-underline-offset: .4em; }
 
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
@@ -187,8 +201,8 @@ h2.headline { font-size: clamp(2rem, 4.6vw, 3.25rem); }
 
 <header class="top">
     <a class="brand glass" href="#gryning" data-i18n-aria="home" aria-label="Evidea, till sidans början">
-        <span class="brand__mark" aria-hidden="true"></span>
-        <span class="brand__name">EVIDEA</span>
+        <img class="brand__mark" src="assets/logo-mark.png" alt="" width="220" height="168">
+        <span class="brand__name">Evidea</span>
     </a>
 
     <nav class="acts glass" data-i18n-aria="nav_label" aria-label="Sidans tre delar">
@@ -252,6 +266,7 @@ h2.headline { font-size: clamp(2rem, 4.6vw, 3.25rem); }
                 </ul>
                 <div class="actions">
                     <a class="btn" data-contact href="mailto:konrad@konradpersson.se?subject=Evidea"><span data-i18n="contact">Hör av dig</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg></a>
+                    <a class="btn btn--quiet" href="om/"><span data-i18n="about_link">Om Evidea</span></a>
                     <p class="note" data-i18n="contact_note">Vill du följa arbetet, bidra med kunskap eller samarbeta?</p>
                 </div>
             </div>
@@ -261,6 +276,12 @@ h2.headline { font-size: clamp(2rem, 4.6vw, 3.25rem); }
 </main>
 
 <footer class="foot">
+    <p class="foot__tagline" data-i18n="tagline">Från påstående till källa</p>
+    <ul>
+        <li><a href="om/" data-i18n="nav_about">Om Evidea</a></li>
+        <li><a href="artiklar/hemma-eller-pa-sjukhus/" data-i18n="nav_article">Artikel</a></li>
+        <li><a href="varumarke/" data-i18n="nav_brand">Varumärke</a></li>
+    </ul>
     <p data-i18n="footer">Evidea är under utveckling. Det här är en första inblick.</p>
 </footer>
 
@@ -304,6 +325,11 @@ const EN = {
     contact: 'Get in touch',
     contact_note: 'Would you like to follow the work, contribute knowledge or collaborate?',
     contact_subject: 'A conversation about Evidea',
+    about_link: 'About Evidea',
+    tagline: 'From claim to source',
+    nav_about: 'About Evidea',
+    nav_article: 'Article',
+    nav_brand: 'Brand',
     footer: 'Evidea is in development. This is a first look.'
 };
 const SV_ONLY = { contact_subject: 'Ett samtal om Evidea', language_changed: 'Språket har ändrats till svenska.', og_locale: 'sv_SE' };
@@ -427,7 +453,7 @@ let currentLang = 'sv';
             ],
             phys: { ampScale: 0.95, freqScale: 1.0, speedScale: 0.90, cradleLift: 1.0, choppiness: 0.0, baseYOffset: 0 },
             weather: { rain: 0, glow: 0, stars: 0 },
-            ui: { textPrimary: '#1A3C5A', textSecondary: '#3B6482', cardBg: 'rgba(251, 249, 244, 0.86)', cardBorder: 'rgba(255, 255, 255, 0.88)', accentBtn: '#28628E', accentBtnText: '#FAF8F5', badgeBg: 'rgba(255, 255, 255, 0.65)', theme: '#78B9BE' }
+            ui: { textPrimary: '#0F2F4F', textSecondary: '#34506B', cardBg: 'rgba(251, 247, 239, 0.88)', cardBorder: 'rgba(255, 255, 255, 0.88)', accentBtn: '#0F2F4F', accentBtnText: '#FBF7EF', badgeBg: 'rgba(255, 255, 255, 0.65)', theme: '#78B9BE' }
         },
         { // 2. Storm
             sky: ['#1B2D42', '#2E4863', '#4B6B88', '#6D8EA6'],
@@ -446,7 +472,7 @@ let currentLang = 'sv';
             ],
             phys: { ampScale: 1.68, freqScale: 1.25, speedScale: 1.75, cradleLift: 0.45, choppiness: 0.85, baseYOffset: -22 },
             weather: { rain: 1, glow: 0, stars: 0 },
-            ui: { textPrimary: '#F2F7FA', textSecondary: '#C2D6E6', cardBg: 'rgba(22, 42, 64, 0.84)', cardBorder: 'rgba(165, 200, 228, 0.32)', accentBtn: '#5496C4', accentBtnText: '#FFFFFF', badgeBg: 'rgba(255, 255, 255, 0.12)', theme: '#1B2D42' }
+            ui: { textPrimary: '#E9EEF2', textSecondary: '#C2D6E6', cardBg: 'rgba(15, 47, 79, 0.86)', cardBorder: 'rgba(169, 211, 240, 0.32)', accentBtn: '#A9D3F0', accentBtnText: '#0F2F4F', badgeBg: 'rgba(255, 255, 255, 0.12)', theme: '#1B2D42' }
         },
         { // 3. Night sky and star map
             sky: ['#071120', '#0E223D', '#193C5E', '#27597B'],
@@ -465,7 +491,7 @@ let currentLang = 'sv';
             ],
             phys: { ampScale: 0.78, freqScale: 0.95, speedScale: 0.70, cradleLift: 0.85, choppiness: 0.0, baseYOffset: 38 },
             weather: { rain: 0, glow: 1, stars: 1 },
-            ui: { textPrimary: '#F0F9FF', textSecondary: '#A8CFE6', cardBg: 'rgba(11, 27, 48, 0.93)', cardBorder: 'rgba(124, 232, 255, 0.30)', accentBtn: '#2596B8', accentBtnText: '#FFFFFF', badgeBg: 'rgba(124, 232, 255, 0.14)', theme: '#071120' }
+            ui: { textPrimary: '#E9EEF2', textSecondary: '#A8CFE6', cardBg: 'rgba(7, 17, 32, 0.92)', cardBorder: 'rgba(34, 193, 179, 0.34)', accentBtn: '#22C1B3', accentBtnText: '#071120', badgeBg: 'rgba(34, 193, 179, 0.14)', theme: '#071120' }
         }
     ];
 
@@ -711,7 +737,7 @@ let currentLang = 'sv';
             g.beginPath(); g.arc(p.x, p.y, n.r, 0, Math.PI * 2); g.fill();
 
             if (showAll || sel || i === HUB) {
-                g.font = `${i === HUB ? 700 : 600} ${fontPx}px "Plus Jakarta Sans", sans-serif`;
+                g.font = `${i === HUB ? 700 : 600} ${fontPx}px "Literata", Georgia, serif`;
                 g.fillStyle = 'rgba(230,249,255,0.94)';
                 const half = g.measureText(labels[i]).width / 2 + 8;
                 // Stars in the lower row carry their label underneath, clear of the lines above them.
