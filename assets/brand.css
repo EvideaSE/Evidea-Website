@@ -109,10 +109,12 @@
   --duration-slow: calc(var(--duration) * 3);
 }
 
-/* ---------- Theme: follows the system unless data-theme is set ---------- */
-:root { color-scheme: light dark; }
-:root[data-theme="light"] { color-scheme: light; }
-:root[data-theme="dark"]  { color-scheme: dark; }
+/* ---------- Theme: light, whatever the device prefers ---------- */
+/* Dark is not ready to be a default yet. It shows only when the visitor picks it
+   with the switch in the footer, which sets data-theme="dark" on <html>.
+   To follow the device again, set color-scheme to "light dark" here. */
+:root { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
 
 /* ---------- Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
@@ -214,10 +216,6 @@ hr { margin: var(--space-2xl) 0; border: 0; border-block-start: 2px solid var(--
 .logo img { display: block; block-size: 1.6em; inline-size: auto; }
 /* Raster logos: .on-light shows on light surfaces, .on-dark on dark ones */
 .logo .on-dark { display: none; }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .logo .on-light { display: none; }
-  :root:not([data-theme="light"]) .logo .on-dark { display: block; }
-}
 :root[data-theme="dark"] .logo .on-light { display: none; }
 :root[data-theme="dark"] .logo .on-dark { display: block; }
 

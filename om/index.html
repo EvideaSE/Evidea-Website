@@ -11,9 +11,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#FBF7EF" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0E141A" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FBF7EF">
+<!-- Light by default. Dark only when the visitor chose it in the footer; set before the page paints. -->
+<script>try { if (localStorage.getItem('evidea.theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (e) {}</script>
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Om Evidea | Från påstående till källa</title>
 <meta name="description" content="Evidea är en öppen plattform under uppbyggnad för neutral och källgranskad kunskap om graviditet och förlossning. Vad vi gör, hur vi arbetar och vilka vi är.">
@@ -157,6 +158,10 @@
     <div class="legal">
         <span>© 2026 Evidea</span>
         <span data-i18n="footer_status">Evidea är under utveckling.</span>
+        <div class="lang theme-switch" role="group" data-i18n-aria="theme_label" aria-label="Välj färgläge">
+            <button type="button" data-theme-choice="light" aria-pressed="true" data-i18n="theme_light">Ljust</button>
+            <button type="button" data-theme-choice="dark" aria-pressed="false" data-i18n="theme_dark">Mörkt</button>
+        </div>
     </div>
 </footer>
 
