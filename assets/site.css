@@ -27,9 +27,7 @@ h1, h2, h3 { color: var(--color-primary); }
 
 /* The symbol is a raster image drawn for light surfaces, so in dark mode it sits on a light disc. */
 .logo img { block-size: 1.7em; border-radius: 0; }
-@media (prefers-color-scheme: dark) {
-  .logo img { padding: 0.2em 0.35em; border-radius: var(--radius); background: #FBF7EF; block-size: 2em; }
-}
+:root[data-theme="dark"] .logo img { padding: 0.2em 0.35em; border-radius: var(--radius); background: #FBF7EF; block-size: 2em; }
 
 /* Language switch: two small labels, the chosen one filled. */
 .lang { display: flex; gap: 2px; padding: 2px; border: 1px solid var(--color-line); border-radius: var(--radius); }
@@ -44,6 +42,9 @@ h1, h2, h3 { color: var(--color-primary); }
 .lang button:where(:hover:not(:disabled)) { background: var(--color-wash); }
 .lang button[aria-pressed="true"],
 .lang button[aria-pressed="true"]:hover { background: var(--color-primary); color: var(--color-paper); }
+
+/* Theme switch in the footer: same look as the language switch, pushed to the end of the row. */
+.theme-switch { margin-inline-start: auto; }
 
 @media (max-width: 40rem) {
   .site-header .lang { margin-inline-start: auto; }

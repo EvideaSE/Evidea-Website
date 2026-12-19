@@ -1,5 +1,5 @@
 /* ======================================================================
-   EVIDEA SITE: language and contact, shared by the content pages.
+   EVIDEA SITE: language, theme and contact, shared by the content pages.
 
    Swedish is the default and lives in each page's markup, so it has one
    home. The English for the shared header and footer is in SHARED_EN
@@ -24,6 +24,9 @@
         nav_brand: 'Brand',
         language_label: 'Choose language',
         language_changed: 'Language changed to English.',
+        theme_label: 'Choose colour mode',
+        theme_light: 'Light',
+        theme_dark: 'Dark',
         tagline: 'From claim to source',
         footer_about: 'An open platform in the making for neutral, source-verified knowledge about pregnancy and birth.',
         footer_pages: 'Pages',
@@ -91,6 +94,25 @@
         try { localStorage.setItem(STORAGE_KEY, lang); } catch { /* optional */ }
         syncUrl(lang);
     }));
+
+    /* Theme. The site is light whatever the device prefers. Dark shows only after
+       the visitor picks it in the footer, and the choice is remembered. Each page
+       also reads the stored choice in its <head>, so a dark page never flashes light. */
+    const THEME_KEY = 'evidea.theme';
+    const THEME_COLOR = { light: '#FBF7EF', dark: '#0E141A' };
+    function applyTheme(theme) {
+        if (theme === 'dark') document.documentElement.dataset.theme = 'dark';
+        else delete document.documentElement.dataset.theme;
+        setMeta('meta[name="color-scheme"]', theme);
+        setMeta('meta[name="theme-color"]', THEME_COLOR[theme]);
+        document.querySelectorAll('[data-theme-choice]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.themeChoice === theme)));
+    }
+    document.querySelectorAll('[data-theme-choice]').forEach(b => b.addEventListener('click', () => {
+        const theme = b.dataset.themeChoice === 'dark' ? 'dark' : 'light';
+        applyTheme(theme);
+        try { if (theme === 'dark') localStorage.setItem(THEME_KEY, 'dark'); else localStorage.removeItem(THEME_KEY); } catch { /* optional */ }
+    }));
+    applyTheme(document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
 
     let requested = null;
     try { requested = valid(new URL(location.href).searchParams.get('lang')); } catch { /* ignore */ }
